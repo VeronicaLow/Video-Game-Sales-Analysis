@@ -2,8 +2,23 @@
 Exploratory data analysis of 16,700+ [Video Game Titles' Sales Records](https://www.kaggle.com/datasets/ghassenkhaled/video-games-data/data) (1980-2020) to understand what drives sales across genres, platforms and regions: 16,719 rows × 16 columns covering sales by region,
 genre, publisher, critic/user scores and ESRB ratings.
 
-## Tools
-Python · pandas · NumPy · matplotlib · seaborn · Jupyter
+## Lets connect:
+[Go to my LinkedIn](https://www.linkedin.com/in/veronica-low-4a4b931bb/)
+
+## About this project
+
+This project takes a raw video game sales dataset through the full analysis
+workflow: loading and exploring the data, auditing its quality, cleaning it, and visualising it
+to answer business questions.
+
+The scenario I framed it around is a game publisher or studio's strategy team deciding where
+to invest. The seven questions are the kind such a team might ask before committing budget:
+what sells, how risky it is, which regions and genres to target, and whether reviews matter.
+
+At the end of the project, I reflect on my choices (the limitations) in how I cleaned the data, how they could affect the results and interpretation of it.
+
+## Tools and libraries
+Python · Google Colab · pandas · NumPy · matplotlib · seaborn  
 
 ## Summary
 - **The market is a lottery with a few jackpots.** Median global sales are ~0.17M units
@@ -27,17 +42,17 @@ Python · pandas · NumPy · matplotlib · seaborn · Jupyter
 
 
 ## How I Approached the Analysis
-**1. Data exploration** – structure, summary statistics, correlation matrix, data quality evaluation.
+**1. Data exploration**: Understanding the data, summary statistics, correlation matrix, data quality evaluation.
 
-**2. Data cleaning**
+**2. Data cleaning decisions**
 - Dropped 2 rows with missing Name/Genre
-- Imputed Critic_Score and User_Score using genre medians (trade-offs discussed under Limitations)
+- Imputed `Critic_Score` and `User_Score` using genre medians (trade-offs discussed under Limitations)
 - Imputed Release_Year using platform mode
 - Replaced missing review counts with 0; labelled missing Publisher/Developer "Unknown" and missing ratings "Not_Rated"
 - Converted `User_Score` from text (contained "tbd") to numeric
-- Kept sales outliers (IQR method) as they reflect genuine "blockbuster" behaviour
+- Kept sales outliers as they reflect genuine blockbuster behaviour
 
-**3. Visualisation and interpretation** – 7 charts answering the questions above.
+**3. Visualisation, interpretation and recommendations** – 7 charts answering the questions above.
 
 ## Key findings and recommendations
 ### 1. Best-selling games
