@@ -21,7 +21,7 @@ At the end of the project, I reflect on my choices (the limitations) in how I cl
 Python · Google Colab · pandas · NumPy · matplotlib · seaborn  
 
 ## Summary
-- **The market is a lottery with a few jackpots.** Median global sales are ~0.17M units
+- Median global sales are ~0.17M units
   against a maximum of 82.5M, so a handful of blockbusters account for a disproportionate
   share of sales. This suggests keeping most investment in proven franchises and capping
   budgets on experimental titles.
